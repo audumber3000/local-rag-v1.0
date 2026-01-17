@@ -1,0 +1,4 @@
+ollama
+fastapi
+chromadb
+uvicorn
